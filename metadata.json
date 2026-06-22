@@ -1,0 +1,6 @@
+{
+  "name": "Музей утраченного искусства",
+  "description": "Мемориальный цифровой музей произведений искусства, которые были утрачены, уничтожены, запрещены или стёрты историей.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
